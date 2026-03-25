@@ -1,0 +1,2 @@
+# Este proyecto no requiere librerías externas.
+# Usa únicamente la librería estándar de Python.
